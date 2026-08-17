@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Lawphem LLC</title>
+<meta name="description" content="How Lawphem LLC handles marketplace data in its internal Command Center application.">
+<style>
+  :root { --ink:#1a1a1a; --muted:#5c5c5c; --line:#e3e3e3; --accent:#0b6b4f; --bg:#fff; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink);
+         font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif; }
+  .wrap { max-width:760px; margin:0 auto; padding:48px 24px 96px; }
+  header { border-bottom:2px solid var(--ink); padding-bottom:20px; margin-bottom:36px; }
+  h1 { font-size:30px; margin:0 0 6px; letter-spacing:-.4px; }
+  .sub { color:var(--muted); font-size:14px; margin:0; }
+  h2 { font-size:19px; margin:38px 0 10px; letter-spacing:-.2px; }
+  h3 { font-size:15px; margin:22px 0 6px; color:var(--accent); }
+  p, li { color:#2b2b2b; }
+  ul { padding-left:20px; }
+  li { margin:5px 0; }
+  .callout { border-left:3px solid var(--accent); background:#f4faf7;
+             padding:14px 18px; margin:20px 0; border-radius:0 4px 4px 0; }
+  .callout p { margin:0; }
+  table { border-collapse:collapse; width:100%; margin:16px 0; font-size:14.5px; }
+  th, td { text-align:left; padding:9px 10px; border-bottom:1px solid var(--line);
+           vertical-align:top; }
+  th { background:#fafafa; font-weight:600; }
+  code { background:#f4f4f4; padding:1px 5px; border-radius:3px; font-size:13.5px; }
+  footer { margin-top:56px; padding-top:20px; border-top:1px solid var(--line);
+           color:var(--muted); font-size:13.5px; }
+  a { color:var(--accent); }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <h1>Privacy Policy</h1>
+  <p class="sub">Lawphem LLC &middot; Lawphem Command Center &middot; Effective 16 August 2026</p>
+</header>
+
+<h2>Who this covers</h2>
+<p>Lawphem LLC operates an internal business application called the <strong>Lawphem
+Command Center</strong>. It is a private bookkeeping and inventory tool used only by
+the owners and staff of Lawphem LLC to run our own retail business. It is not a
+product offered to the public, there are no customer accounts, and nobody outside
+our business can sign in to it.</p>
+
+<p>This policy explains what data the application receives from the marketplaces
+we sell on &mdash; including eBay &mdash; and what we do with it.</p>
+
+<h2>What we access, and why</h2>
+
+<p>When we connect our own eBay seller account to the application, eBay grants it
+<strong>read-only</strong> permission to two things:</p>
+
+<table>
+  <tr><th>Permission</th><th>What it is for</th></tr>
+  <tr>
+    <td><code>sell.finances</code></td>
+    <td>Reading our own sales, fees, refunds, shipping-label costs and payouts,
+        so the application can work out whether a product made money.</td>
+  </tr>
+  <tr>
+    <td><code>sell.fulfillment.readonly</code></td>
+    <td>Reading our own order records so a sale can be matched to what it cost
+        us to buy and ship.</td>
+  </tr>
+</table>
+
+<p>Both are read-only. The application cannot create listings, change prices,
+issue refunds, move money, or alter anything in our eBay account.</p>
+
+<h2>What we deliberately do not keep</h2>
+
+<div class="callout">
+  <p><strong>We discard buyer personal information before it is ever stored.</strong>
+  eBay's reports include the buyer's name, username and delivery address. The
+  application removes these fields by name as it reads the file, and they are
+  never written to our records.</p>
+</div>
+
+<p>Specifically, the following are dropped and not retained:</p>
+<ul>
+  <li>Buyer name</li>
+  <li>Buyer username</li>
+  <li>Ship-to city</li>
+  <li>Ship-to state, province or region</li>
+  <li>Ship-to postal code</li>
+  <li>Ship-to country</li>
+</ul>
+
+<p>We do not collect buyers' phone numbers, email addresses or payment details at
+any point. We have no use for them: the application exists to answer questions
+about cost and profit, and none of those questions require knowing who the buyer
+was.</p>
+
+<h2>What we do keep</h2>
+
+<p>Only the commercial detail of our own transactions:</p>
+<ul>
+  <li>Order number and date</li>
+  <li>Item title, item number and quantity</li>
+  <li>Sale amount, shipping charged, discounts</li>
+  <li>Marketplace fees, refunds and adjustments</li>
+  <li>Shipping-label cost and carrier</li>
+  <li>Amount paid out to our business bank account</li>
+</ul>
+
+<p>This is our own financial record. It is the same information that appears on
+our seller statements.</p>
+
+<h2>How it is stored</h2>
+<ul>
+  <li>Records are held in a private database hosted on Amazon Web Services,
+      operated solely by Lawphem LLC.</li>
+  <li>The application is reached over an encrypted (HTTPS) connection and is
+      behind a password. There is no public sign-up.</li>
+  <li>Access tokens issued by eBay are stored on our own systems, restricted to
+      the operating-system account that runs the application, and are never
+      placed in our source code.</li>
+  <li>Staff access is limited to what a person's role requires.</li>
+</ul>
+
+<h2>Who we share it with</h2>
+<p><strong>Nobody.</strong> We do not sell, rent, trade or disclose this data. We do
+not use it for advertising, and we do not share it with data brokers or analytics
+companies. It is used only inside our own business, for our own bookkeeping.</p>
+
+<p>The only exception is if we were legally required to disclose something &mdash;
+for example, a valid court order, or providing our own records to our accountant
+or tax authorities, as any business must.</p>
+
+<h2>How long we keep it</h2>
+<p>We keep our sales and expense records for as long as we are required to for
+tax and accounting purposes, and for as long as they are useful for running the
+business. Because buyer personal information is discarded on arrival, there is no
+buyer personal data sitting in our records to age out.</p>
+
+<h2>Revoking access</h2>
+<p>As the eBay account holder, we can withdraw the application's permission at
+any time from eBay's account settings, under third-party application access.
+Doing so immediately stops the application from reading anything further.</p>
+
+<h2>Marketplace account deletion and closure</h2>
+<p>Because the application does not store eBay users' personal information, there
+is no personal data for us to erase when an eBay user closes their account. We
+have declined eBay's account-deletion notification subscription on that basis.</p>
+
+<h2>Other marketplaces</h2>
+<p>The same approach applies to every marketplace we sell on, including TikTok
+Shop and Whatnot: buyer names and delivery addresses are removed on import, and
+only the commercial figures are kept.</p>
+
+<h2>Cookies and tracking</h2>
+<p>This website is a plain set of pages. It sets no cookies and runs no analytics
+or advertising trackers. The application itself uses only the session cookie
+needed to keep a signed-in user signed in.</p>
+
+<h2>Changes</h2>
+<p>If this policy changes, the revised version will be posted on this page with a
+new effective date.</p>
+
+<h2>Contact</h2>
+<p>Questions about this policy can be sent to
+<a href="mailto:lawphemproducts@gmail.com">lawphemproducts@gmail.com</a>.</p>
+
+<footer>
+  Lawphem LLC &middot; Last updated 16 August 2026 &middot;
+  <a href="./">Home</a>
+</footer>
+
+</div>
+</body>
+</html>
